@@ -11,22 +11,29 @@ Styling, actions, labeling, metadata - every layer options in fact except joins 
 
 ## How to use it ?
 ----------------
-### set up a classical qgis project somewhere
+### 1- Set up a classical qgis project somewhere
 Save a project somewhere with some styling, labeling, and so on.
 If you want some hierarchical menu, just use groups and sub groups in layer's panel, they will be reused to build the same hierarchical menu. 
 _Tip : create an empty group named "-" to build a separator line in dropdown menu_
 
 _Note: If you want users to access that project, save it to a shared network place, better read only fo users except for the project administrator. Using a version control system could be a very good idea here. _
 
-### configure the plugin to read those projects
+### 2 - Configure the plugin to read those projects
 
-* in menu / Plugins / Layer menu from project :
+* Go to menu / Plugins / Layer menu from project :
+![Open plugin configuration window](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/config_window_access_en.png)
 
+![configuration window](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/config_window_en.png)
+
+Press "+" button to add a .qgs project to the list. 
+You can change the alias that will be the menu name in QGIS
+Following options are available:
+* Show title and abstract in tooltip : this is a convenient way to show some metadata to end users before they add it o the working session even if they don't know that metadata are available in layer properties
+* Load all layers item: adds an entry at the end of every menu's node that allow user to load all menu items at once. Very useful when you want to load all topo maps for every zoom level for instance.
+* Create Group : Layer will be added inside a group, taking the name of the menu node. 
 
 When the plugin is configured (choice of a project via the plugin menu), a new menu appears, based on all the layers that contain the original project.
-
-Option of the plugin "Load all layers item" if it is checked load all the layers of the same level submenu
-Create group" option put the new layer in a group with the name of the parent level menu 
+![dropdown menu en](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/drop_down_menu_en.png)
 
 
 
@@ -47,7 +54,11 @@ https://github.com/xcaeag/MenuFromProject-Qgis-Plugin/wiki
 
 Lorsque le plugin est configuré (choix des projets et attribution d'un nom associé via le menu Extensions - Layers menu from projects), de nouveaux menus apparaissent, pour chacun des projets sélectionnés. Chaque item de menu correspond alors à une couche du projet et déclenche son ouverture.
 
+![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/config_window_fr.png)
 Astuce : des séparateurs seront crées à l'emplacement des groupes de couche nommés "-" dans le projet original.
+![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_all_option_fr.png)
 
 L'option du plugin "option de menu 'tout ajouter'", si elle est cochée permet de charger l'ensemble des couches d'un même niveau de sous-menu
+
 L'option "Créer un groupe au chargement de la couche" place la nouvelle couche sous un groupe portant le nom du menu 
+![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_group_option_fr.png)
