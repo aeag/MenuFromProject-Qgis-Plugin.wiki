@@ -26,7 +26,7 @@ _Note_: _If you want users to access that project, save it to a shared network p
 
 ![configuration window](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/config_window_en.png)
 
-Press "+" button to add a .qgs project to the list. 
+*Press "+" button to add a .qgs project to the list. 
 You can change the alias that will be the menu name in QGIS
 
 Following options are available:
