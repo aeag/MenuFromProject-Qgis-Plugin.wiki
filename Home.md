@@ -37,8 +37,10 @@ Following options are available:
 When the plugin is configured (choice of a project via the plugin menu), a new menu appears, based on all the layers that contain the original project.
 ![dropdown menu en](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/drop_down_menu_en.png)
 
-When adding all layers from "Version Niveau de Gris" folder gives this in layer's tree:
+When adding all layers from "Version Niveau de Gris" folder render like this in layer's tree:
+![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_group_option_en2.png)
 ![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_group_option_fr.png)
+
 
 #########################################################################
 
