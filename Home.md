@@ -14,9 +14,9 @@ Styling, actions, labeling, metadata - every layer options in fact except joins 
 ### 1- Set up a classical qgis project somewhere
 Save a project somewhere with some styling, labeling, and so on.
 If you want some hierarchical menu, just use groups and sub groups in layer's panel, they will be reused to build the same hierarchical menu. 
-_Tip : create an empty group named "-" to build a separator line in dropdown menu_
+_Tip_ : _create an empty group named "-" to build a separator line in dropdown menu_
 
-_Note: If you want users to access that project, save it to a shared network place, better read only fo users except for the project administrator. Using a version control system could be a very good idea here. _
+_Note_: _If you want users to access that project, save it to a shared network place, better read only fo users except for the project administrator. Using a version control system could be a very good idea here._
 
 ### 2 - Configure the plugin to read those projects
 
@@ -27,10 +27,11 @@ _Note: If you want users to access that project, save it to a shared network pla
 
 Press "+" button to add a .qgs project to the list. 
 You can change the alias that will be the menu name in QGIS
+
 Following options are available:
-* Show title and abstract in tooltip : this is a convenient way to show some metadata to end users before they add it o the working session even if they don't know that metadata are available in layer properties
-* Load all layers item: adds an entry at the end of every menu's node that allow user to load all menu items at once. Very useful when you want to load all topo maps for every zoom level for instance.
-* Create Group : Layer will be added inside a group, taking the name of the menu node. 
+* _Show title and abstract in tooltip_ : this is a convenient way to show some metadata to end users before they add it o the working session even if they don't know that metadata are available in layer properties
+* _Load all layers item_: adds an entry at the end of every menu's node that allow user to load all menu items at once. Very useful when you want to load all topo maps for every zoom level for instance.
+* _Create Group_ : Layer will be added inside a group, taking the name of the menu node. 
 
 When the plugin is configured (choice of a project via the plugin menu), a new menu appears, based on all the layers that contain the original project.
 ![dropdown menu en](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/drop_down_menu_en.png)
