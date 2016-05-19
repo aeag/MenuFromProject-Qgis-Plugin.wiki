@@ -14,6 +14,7 @@ Styling, actions, labeling, metadata - every layer options in fact except joins 
 ### 1- Set up a classical qgis project somewhere
 Save a project somewhere with some styling, labeling, and so on.
 If you want some hierarchical menu, just use groups and sub groups in layer's panel, they will be reused to build the same hierarchical menu. 
+
 _Tip_ : _create an empty group named "-" to build a separator line in dropdown menu_
 
 _Note_: _If you want users to access that project, save it to a shared network place, better read only fo users except for the project administrator. Using a version control system could be a very good idea here._
