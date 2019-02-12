@@ -71,4 +71,4 @@ L'option "Créer un groupe au chargement de la couche" place la nouvelle couche 
 
 # Démo 
 
-![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/menu-tuto-en.gif)
+![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/menu_from_project/doc/menu-tuto-en.gif)
