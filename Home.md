@@ -51,11 +51,9 @@ When adding all layers from "Version Niveau de Gris" folder render like this in 
 #MenuFromProject-Qgis-Plugin (Français)
 ======================================
 
-Cette extension pour QGIS permet de construire automatiquement des menus déroulants permettant d'ajouter des couches préstylées définies dans des projets qgis externes. 
+Cette extension pour QGIS permet de construire automatiquement des menus déroulants permettant d'ajouter des couches pré-stylées définies dans des projets QGIS externes. 
 Tous les paramètrages des couches, le style, les étiquettes, les actions, les métadonnées.. sont conservées. La maintenance se résume à la gestion de quelques projets QGIS centralisés. 
 	
-La documentation complète est ici: 
-https://github.com/xcaeag/MenuFromProject-Qgis-Plugin/wiki
 
 ##Comment l'utiliser?
 -------------------
@@ -70,3 +68,7 @@ L'option du plugin "option de menu 'tout ajouter'", si elle est cochée permet d
 
 L'option "Créer un groupe au chargement de la couche" place la nouvelle couche sous un groupe portant le nom du menu 
 ![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_group_option_fr.png)
+
+# Démo 
+
+![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/menu-tuto-en.gif)
