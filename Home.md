@@ -1,16 +1,24 @@
 Welcome to the MenuFromProject-Qgis-Plugin documentation and wiki pages!
 
-# MenuFromProject-Qgis-Plugin (English version)
+# MenuFromProject-Qgis-Plugin
 
-That plugin provides a convenient way to add prestyled and preconfigured frequently used layers using dropdown menus built by simply reading existing QGIS projects
+That plugin provides a convenient way to add prestyled and preconfigured frequently used layers using dropdown menus built by simply reading existing QGIS projects (qgs, qgz, postgres)
 
 Styling, actions, labeling, metadata - every layer options in fact except joins - are reused as defined in source .qgs projects
 
 ## How to use it ?
 
+When the plugin is configured (choice of a project via the plugin menu), a new menu appears, based on all the layers that contain the original project.
+
 ### 1.  Set up a classical qgis project somewhere
 
 Save a project somewhere with some styling, labeling, and so on.
+
+Attention : the project must be configured to record absolute paths.
+
+The project might be stored in a PostgreSQL database (https://qgis.org/en/site/forusers/visualchangelog32/index.html#feature-saving-and-loading-projects-in-postgresql-database). You need to copy/paste the project URI (Project properties -> General) into the field.
+...and QGZ (https://qgis.org/en/site/forusers/visualchangelog30/index.html#feature-new-zipped-project-file-format-qgz)
+
 If you want some hierarchical menu, just use groups and sub groups in layer's panel, they will be reused to build the same hierarchical menu. 
 
 _Tip_ : _create an empty group named "-" to build a separator line in dropdown menu_
@@ -25,18 +33,16 @@ _Note_: _If you want users to access that project, save it to a shared network p
 
 ![configuration window](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/config_window_en.png)
 
-* Press "+" button to add a .qgs project to the list. 
+* Press "+" button to add a .qgs, .qgz project to the list (or paste a pg URI). 
 You can change the alias that will be the menu name in QGIS
 
 Following options are available:
+
 * _Show title and abstract in tooltip_ : this is a convenient way to show some metadata to end users before they add it o the working session even if they don't know that metadata are available in layer properties
 * _Load all layers item_: adds an entry at the end of every menu's node that allow user to load all menu items at once. Very useful when you want to load all topo maps for every zoom level for instance.
 * _Create Group_ : Layer will be added inside a group, taking the name of the menu node. 
 
-When the plugin is configured (choice of a project via the plugin menu), a new menu appears, based on all the layers that contain the original project.
-
 ![dropdown menu en](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/drop_down_menu_en.png)
-
 
 When adding all layers from "Version Niveau de Gris" folder render like this in layer's tree:
 
@@ -44,11 +50,14 @@ When adding all layers from "Version Niveau de Gris" folder render like this in 
 
 ![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_group_option_fr.png)
 
+You can hide the administration dialog of the plugin by adding a `menu_from_project/is_setup_visible` to `false` in the QGIS INI file. This is useful when you deploy QGIS within an organization.
+When the plugin is configured (choice of a project via the plugin menu), a new menu appears, based on all the layers that contain the original project.
+
 ***
 
 # MenuFromProject-Qgis-Plugin (Français)
 
-Cette extension pour QGIS permet de construire automatiquement des menus déroulants permettant d'ajouter des couches pré-stylées définies dans des projets QGIS externes. 
+Cette extension pour QGIS permet de construire automatiquement des menus déroulants permettant d'ajouter des couches pré-stylées définies dans des projets QGIS externes "modèles" (qgs, qgz, postgres). 
 Tous les paramètrages des couches, le style, les étiquettes, les actions, les métadonnées.. sont conservées. La maintenance se résume à la gestion de quelques projets QGIS centralisés. 
 	
 ## Comment l'utiliser?
@@ -57,7 +66,7 @@ Lorsque le plugin est configuré (choix des projets et attribution d'un nom asso
 
 ![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/config_window_fr.png)
 
-Astuce : des séparateurs seront crées à l'emplacement des groupes de couche nommés "-" dans le projet original.
+_Astuce : des séparateurs seront crées à l'emplacement des groupes de couche nommés "-" dans le projet original._
 
 ![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_all_option_fr.png)
 
@@ -66,6 +75,8 @@ L'option du plugin "option de menu 'tout ajouter'", si elle est cochée permet d
 L'option "Créer un groupe au chargement de la couche" place la nouvelle couche sous un groupe portant le nom du menu 
 
 ![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_group_option_fr.png)
+
+Vous pouvez cacher la fenêtre d'administration du plugin en ajoutant une variable `menu_from_project/is_setup_visible` à `false` dans le fichier INI de QGIS. Ceci est utile quand QGIS est déployé au sein d'une organisation.
 
 # Démo 
 
