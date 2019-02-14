@@ -1,10 +1,8 @@
-Welcome to the MenuFromProject-Qgis-Plugin documentation and wiki pages!
-
-# MenuFromProject-Qgis-Plugin
+Welcome to the MenuFromProject-Qgis-Plugin documentation and wiki pages !
 
 That plugin provides a convenient way to add prestyled and preconfigured frequently used layers using dropdown menus built by simply reading existing QGIS projects (qgs, qgz, postgres)
 
-Styling, actions, labeling, metadata - every layer options in fact except joins - are reused as defined in source .qgs projects
+Styling, actions, labeling, metadata - every layer options in fact except joins - are reused as defined in source projects
 
 ![dropdown menu en](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/drop_down_menu_en.png)
 
