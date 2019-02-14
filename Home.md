@@ -64,11 +64,19 @@ Tous les paramètrages des couches, le style, les étiquettes, les actions, les 
 
 Lorsque le plugin est configuré (choix des projets et attribution d'un nom associé via le menu Extensions - Layers menu from projects), de nouveaux menus apparaissent, pour chacun des projets sélectionnés. Chaque item de menu correspond alors à une couche du projet et déclenche son ouverture.
 
-![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/config_window_fr.png)
+### 1.  Construire un beau projet
+
+Sauver le projet sur un espace partagé avec ses styles, étiquetages... une arborescence de groupes à l'image du futur menu.
 
 _Astuce : des séparateurs seront crées à l'emplacement des groupes de couche nommés "-" dans le projet original._
+_Astuce : créer un groupe vide nommé "-" pour placer un séparateur à cet endroit dans le futur menu_
+_Attention : le projet doit être configuré pour enregistrer des chemins absolus._
+_Le projet peut être sauvé au format qgz, ou dans une base PostgreSQL. (https://qgis.org/en/site/forusers/visualchangelog32/index.html#feature-saving-and-loading-projects-in-postgresql-database)._
+_Note: le projet placé dans un espace partagé du réseau permettra à différents utilisateurs d'exploiter les mêmes ressources._
 
-![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_all_option_fr.png)
+### 2. Configurer le plugin
+
+* menu / Plugins / Layer menu from project :
 
 L'option du plugin "option de menu 'tout ajouter'", si elle est cochée permet de charger l'ensemble des couches d'un même niveau de sous-menu
 
