@@ -44,16 +44,13 @@ Following options are available:
 
 * _Load all layers item_: adds an entry at the end of every menu's node that allow user to load all menu items at once. Very useful when you want to load all topo maps for every zoom level for instance.
 
-* _Create Group_ : Layer will be added inside a group, taking the name of the menu node. 
-
-When adding all layers from "Version Niveau de Gris" folder render like this in layer's tree:
-
 ![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_all_option_en.png)
 
 ![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_group_option_en.png)
 
+* _Create Group_ : Layer will be added inside a group, taking the name of the menu node. 
+
 You can hide the administration dialog of the plugin by adding a `menu_from_project/is_setup_visible` to `false` in the QGIS INI file. This is useful when you deploy QGIS within an organization.
-When the plugin is configured (choice of a project via the plugin menu), a new menu appears, based on all the layers that contain the original project.
 
 ***
 
