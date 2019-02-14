@@ -1,11 +1,11 @@
 Welcome to the MenuFromProject-Qgis-Plugin documentation and wiki pages !
 
 - [English version](#english-version)
-  * [How to use it ?](#how-to-use-it--)
+  * [How to use it ?](#how-to-use-it-)
     + [1. Set up a classical qgis project somewhere](#1-set-up-a-classical-qgis-project-somewhere)
     + [2. Configure the plugin to read those projects](#2-configure-the-plugin-to-read-those-projects)
-- [En Français](#en-fran-ais)
-  * [Comment l'utiliser ?](#comment-l-utiliser--)
+- [En Français](#en-français)
+  * [Comment l'utiliser ?](#comment-lutiliser-)
     + [1. Construire un beau projet](#1-construire-un-beau-projet)
     + [2. Configurer le plugin](#2-configurer-le-plugin)
 
