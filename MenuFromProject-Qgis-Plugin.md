@@ -1,5 +1,16 @@
 Welcome to the MenuFromProject-Qgis-Plugin documentation and wiki pages !
 
+- [English version](#english-version)
+  * [How to use it ?](#how-to-use-it--)
+    + [1. Set up a classical qgis project somewhere](#1-set-up-a-classical-qgis-project-somewhere)
+    + [2. Configure the plugin to read those projects](#2-configure-the-plugin-to-read-those-projects)
+- [En Français](#en-fran-ais)
+  * [Comment l'utiliser ?](#comment-l-utiliser--)
+    + [1. Construire un beau projet](#1-construire-un-beau-projet)
+    + [2. Configurer le plugin](#2-configurer-le-plugin)
+
+# English version 
+
 That plugin provides a convenient way to add prestyled and preconfigured frequently used layers using dropdown menus built by simply reading existing QGIS projects (qgs, qgz, postgres)
 
 Styling, actions, labeling, metadata - every layer options in fact except joins - are reused as defined in source projects
@@ -10,7 +21,7 @@ Styling, actions, labeling, metadata - every layer options in fact except joins 
 
 When the plugin is configured (choice of a project via the plugin menu), a new menu appears, based on all the layers that contain the original project.
 
-### 1.  Set up a classical qgis project somewhere
+### 1. Set up a classical qgis project somewhere
 
 Save a project somewhere with some styling, labeling, and so on.
 
@@ -52,7 +63,7 @@ You can hide the administration dialog of the plugin by adding a `menu_from_proj
 
 ***
 
-# MenuFromProject-Qgis-Plugin (Français)
+# En Français
 
 Cette extension pour QGIS permet de construire automatiquement des menus déroulants permettant d'ajouter des couches pré-stylées définies dans des projets QGIS externes "modèles" (qgs, qgz, postgres). 
 
@@ -60,11 +71,11 @@ Tous les paramètrages des couches, le style, les étiquettes, les actions, les 
 	
 ![dropdown menu en](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/drop_down_menu_fr.png)
 
-## Comment l'utiliser?
+## Comment l'utiliser ?
 
 Lorsque le plugin est configuré (choix des projets et attribution d'un nom associé via le menu Extensions - Layers menu from projects), de nouveaux menus apparaissent, pour chacun des projets sélectionnés. Chaque item de menu correspond alors à une couche du projet et déclenche son ouverture.
 
-### 1.  Construire un beau projet
+### 1. Construire un beau projet
 
 Sauver le projet sur un espace partagé avec ses styles, étiquetages... une arborescence de groupes à l'image du futur menu.
 
