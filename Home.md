@@ -76,16 +76,19 @@ _Note: le projet placé dans un espace partagé du réseau permettra à différe
 
 ### 2. Configurer le plugin
 
-* menu / Plugins / Layer menu from project :
+* menu / Extension / Layer menu from project :
 
-L'option du plugin "option de menu 'tout ajouter'", si elle est cochée permet de charger l'ensemble des couches d'un même niveau de sous-menu
+* Bouton "+", puis "..." pour ajouter un projet .qgs, .qgz à la liste (ou coller l'URI d'un projet PostgreSQL). 
+Le nom (modifiable), deviendra le titre du menu.
+Le menu pourra être placé soit dans la barre de menu principale, soit dans le sous-menu "couche / ajouter une couche"
 
-L'option "Créer un groupe au chargement de la couche" place la nouvelle couche sous un groupe portant le nom du menu 
+Quelques options :
 
-![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/add_group_option_fr.png)
+* L'option du plugin "option de menu 'tout ajouter'", si elle est cochée permet de charger l'ensemble des couches d'un même niveau de sous-menu
+
+* L'option "Créer un groupe au chargement de la couche" place la nouvelle couche sous un groupe portant le nom du menu 
+
+* Afficher titre et résumé... assez parlant.
 
 Vous pouvez cacher la fenêtre d'administration du plugin en ajoutant une variable `menu_from_project/is_setup_visible` à `false` dans le fichier INI de QGIS. Ceci est utile quand QGIS est déployé au sein d'une organisation.
 
-# Démo 
-
-![](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/menu-tuto-en.gif)
