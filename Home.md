@@ -18,8 +18,8 @@ Save a project somewhere with some styling, labeling, and so on.
 
 Attention : the project must be configured to record absolute paths.
 
-The project might be stored in a PostgreSQL database (https://qgis.org/en/site/forusers/visualchangelog32/index.html#feature-saving-and-loading-projects-in-postgresql-database). You need to copy/paste the project URI (Project properties -> General) into the field.
-...and QGZ (https://qgis.org/en/site/forusers/visualchangelog30/index.html#feature-new-zipped-project-file-format-qgz)
+The project might be stored in a PostgreSQL database [(see feature-saving-and-loading-projects-in-postgresql-database)](https://qgis.org/en/site/forusers/visualchangelog32/index.html#feature-saving-and-loading-projects-in-postgresql-database). You need to copy/paste the project URI (Project properties -> General) into the field.
+...and QGZ [(see feature-new-zipped-project-file-format-qgz)](https://qgis.org/en/site/forusers/visualchangelog30/index.html#feature-new-zipped-project-file-format-qgz)
 
 If you want some hierarchical menu, just use groups and sub groups in layer's panel, they will be reused to build the same hierarchical menu. 
 
@@ -76,7 +76,7 @@ _Astuce : créer un groupe vide nommé "-" pour placer un séparateur à cet end
 
 _Attention : le projet doit être configuré pour enregistrer des chemins absolus._
 
-_Le projet peut être sauvé au format qgz, ou dans une base PostgreSQL. (https://qgis.org/en/site/forusers/visualchangelog32/index.html#feature-saving-and-loading-projects-in-postgresql-database)._
+_Le projet peut être sauvé au format qgz, ou dans une base PostgreSQL. [(cf. feature-saving-and-loading-projects-in-postgresql-database)](https://qgis.org/en/site/forusers/visualchangelog32/index.html#feature-saving-and-loading-projects-in-postgresql-database)._
 
 _Note: le projet placé dans un espace partagé du réseau permettra à différents utilisateurs d'exploiter les mêmes ressources._
 
