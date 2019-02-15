@@ -34,6 +34,8 @@ _Tip_ : _create an empty group named "-" to build a separator line in dropdown m
 
 _Note_: _If you want users to access that project, save it to a shared network place, better read only fo users except for the project administrator. Using a version control system could be a very good idea here._
 
+![dropdown menu en](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/mapping.png)
+
 ### 2. Configure the plugin to read those projects
 
 * Go to menu / Plugins / Layer menu from project :
@@ -84,6 +86,8 @@ _Astuce : créer un groupe vide nommé "-" pour placer un séparateur à cet end
 _Le projet peut être sauvé au format qgz, ou dans une base PostgreSQL. [(cf. feature-saving-and-loading-projects-in-postgresql-database)](https://qgis.org/en/site/forusers/visualchangelog32/index.html#feature-saving-and-loading-projects-in-postgresql-database)._
 
 _Note: le projet placé dans un espace partagé du réseau permettra à différents utilisateurs d'exploiter les mêmes ressources._
+
+![dropdown menu en](https://raw.githubusercontent.com/xcaeag/MenuFromProject-Qgis-Plugin/master/menu_from_project/doc/mapping.png)
 
 ### 2. Configurer le plugin
 
