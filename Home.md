@@ -25,8 +25,6 @@ When the plugin is configured (choice of a project via the plugin menu), a new m
 
 Save a project somewhere with some styling, labeling, and so on.
 
-Attention : the project must be configured to record absolute paths.
-
 The project might be stored in a PostgreSQL database [(see feature-saving-and-loading-projects-in-postgresql-database)](https://qgis.org/en/site/forusers/visualchangelog32/index.html#feature-saving-and-loading-projects-in-postgresql-database). You need to copy/paste the project URI (Project properties -> General) into the field.
 ...and QGZ [(see feature-new-zipped-project-file-format-qgz)](https://qgis.org/en/site/forusers/visualchangelog30/index.html#feature-new-zipped-project-file-format-qgz)
 
@@ -82,8 +80,6 @@ Sauver le projet sur un espace partagé avec ses styles, étiquetages... une arb
 _Astuce : des séparateurs seront crées à l'emplacement des groupes de couche nommés "-" dans le projet original._
 
 _Astuce : créer un groupe vide nommé "-" pour placer un séparateur à cet endroit dans le futur menu_
-
-_Attention : le projet doit être configuré pour enregistrer des chemins absolus._
 
 _Le projet peut être sauvé au format qgz, ou dans une base PostgreSQL. [(cf. feature-saving-and-loading-projects-in-postgresql-database)](https://qgis.org/en/site/forusers/visualchangelog32/index.html#feature-saving-and-loading-projects-in-postgresql-database)._
 
