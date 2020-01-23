@@ -79,8 +79,6 @@ Lorsque le plugin est configuré (choix des projets et attribution d'un nom asso
 
 Sauver le projet sur un espace partagé avec ses styles, étiquetages... une arborescence de groupes à l'image du futur menu.
 
-_Astuce : des séparateurs seront crées à l'emplacement des groupes de couche nommés "-" dans le projet original._
-
 _Astuce : créer un groupe vide nommé "-" pour placer un séparateur à cet endroit dans le futur menu_
 
 _Le projet peut être sauvé au format qgz, ou dans une base PostgreSQL. [(cf. feature-saving-and-loading-projects-in-postgresql-database)](https://qgis.org/en/site/forusers/visualchangelog32/index.html#feature-saving-and-loading-projects-in-postgresql-database)._
