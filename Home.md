@@ -47,6 +47,10 @@ _Note_: _If you want users to access that project, save it to a shared network p
 * Press "+" button to add a .qgs, .qgz project to the list (or paste a pg URI). 
 You can change the alias that will be the menu name in QGIS
 
+The name will become the title of the menu.
+
+The menu can be placed either in the main menu bar, or in the "layer / add layer" sub-menu, or (since version 1.1) to be merged with the previous project in the same menu.
+
 Following options are available:
 
 * _Show title and abstract in tooltip_ : this is a convenient way to show some metadata to end users before they add it o the working session even if they don't know that metadata are available in layer properties
@@ -75,9 +79,9 @@ Tous les paramètrages des couches, le style, les étiquettes, les actions, les 
 
 Lorsque le plugin est configuré (choix des projets et attribution d'un nom associé via le menu Extensions - Layers menu from projects), de nouveaux menus apparaissent, pour chacun des projets sélectionnés. Chaque item de menu correspond alors à une couche du projet et déclenche son ouverture.
 
-### 1. Construire un beau projet
+### 1. Construire de beaux projets
 
-Sauver le projet sur un espace partagé avec ses styles, étiquetages... une arborescence de groupes à l'image du futur menu.
+Sauver les projets sur un espace partagé avec ses styles, étiquetages... une arborescence de groupes à l'image du futur menu.
 
 _Astuce : créer un groupe vide nommé "-" pour placer un séparateur à cet endroit dans le futur menu_
 
@@ -99,7 +103,7 @@ _Note: le projet placé dans un espace partagé du réseau permettra à différe
 
 Le nom (modifiable), deviendra le titre du menu.
 
-Le menu pourra être placé soit dans la barre de menu principale, soit dans le sous-menu "couche / ajouter une couche"
+Le menu pourra être placé soit dans la barre de menu principale, soit dans le sous-menu "couche / ajouter une couche", ou encore (depuis la version 1.1) d'être fusionné avec le projet précédent dans un même menu.
 
 Quelques options :
 
