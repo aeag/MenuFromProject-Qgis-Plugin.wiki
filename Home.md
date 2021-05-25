@@ -1,1 +1,1 @@
-![Documentation here](https://xcaeag.github.io/MenuFromProject-Qgis-Plugin)
+![Documentation here](https://xcaeag.github.io/MenuFromProject-Qgis-Plugin) : https://xcaeag.github.io/MenuFromProject-Qgis-Plugin
